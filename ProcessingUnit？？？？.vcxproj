@@ -130,6 +130,7 @@
     <ClInclude Include="Executer001.hpp" />
     <ClInclude Include="MemoryUnit001.hpp" />
     <ClInclude Include="MemoryUnit002.hpp" />
+    <ClInclude Include="Table001.hpp" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="FileName.cpp" />

@@ -4,6 +4,8 @@
 #include <functional>
 #include <random>
 
+#include "Table001.hpp"
+
 //world rolling as by INS.
 //Work pattarn is x86. this time.
 //work pattarn mini is x68.
@@ -23,6 +25,8 @@ struct Executer {
 	std::intmax_t DatIdx = 0;
 	std::function<std::deque<Executer::INS>(Executer&, Executer::INS)> Exeri = [](auto& e, INS I)->std::deque<Executer::INS> {return { Executer::INS::None }; };
 	std::intmax_t X = 0;//register.
+
+	Table Random;
 
 	struct LeftBack {
 		std::mt19937 Rnd;

@@ -3,9 +3,11 @@
 
 #include "Executer001.hpp"
 #include "MemoryUnit002.hpp"
+#include "Table001.hpp"
 
 
 struct ProcessUnit {
+	//Table Rnd;
 	Executer Ec;
 	MemoryAndSweeper Mas;
 };
@@ -20,6 +22,7 @@ void UnInit(ProcessUnit& In) {
 struct NPU {//NON Process Units.
 	std::deque<ProcessUnit> Units;
 	MemoryAndSweeper MAS;
+	Table Central;
 };
 
 void AddUnit(NPU& In) {
